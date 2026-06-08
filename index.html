@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz Application</title>
+</head>
+<body>
+    <div class="container">
+        <div class="titleDiv">
+            <div class="title">
+                <h2>Quiz</h2>
+            </div>
+            <div class="titleText">
+                <p>A short quiz to refresh your basic knowledge about space and astronomy.</p>
+            </div>
+        </div>
+        <div class="questions">
+            <div class="question">
+                <div class="questionText">
+                    <p>1. Which celestial body, visible to the naked eye in the sky, is known as the 'Red Planet'?</p>
+                </div>
+                <div id="options">
+                    <div class="option">
+                        <input type="radio" id="q1-a" name="question1" value="A">
+                        <label for="q1-a">A) Mars</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q1-b" name="question1" value="B">
+                        <label for="q1-b">B) Jupiter</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q1-c" name="question1" value="C">
+                        <label for="q1-c">C) Venus</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q1-d" name="question1" value="D">
+                        <label for="q1-d">D) Saturn</label>
+                    </div>
+                </div>
+            </div>
+            <div class="question">
+                <div class="questionText">
+                    <p>2. What is the name of the space mission in 1969 where Neil Armstrong and Buzz Aldrin made the first manned landing on the Moon?</p>
+                </div>
+                <div id="options">
+                    <div class="option">
+                        <input type="radio" id="q2-a" name="question2" value="A">
+                        <label for="q2-a">A) Sputnik 1</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q2-b" name="question2" value="B">
+                        <label for="q2-b">B) Apollo 13</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q2-c" name="question2" value="C">
+                        <label for="q2-c">C) Apollo 11</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q2-d" name="question2" value="D">
+                        <label for="q2-d">D) Voyager 1</label>
+                    </div>
+                </div>
+            </div>
+            <div class="question">
+                <div class="questionText">
+                    <p>3. Which planet in the Solar System is known for its massive and spectacular rings?</p>
+                </div>
+                <div id="options">
+                    <div class="option">
+                        <input type="radio" id="q3-a" name="question3" value="A">
+                        <label for="q3-a">A) Uranus</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q3-b" name="question3" value="B">
+                        <label for="q3-b">B) Saturn</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q3-c" name="question3" value="C">
+                        <label for="q3-c">C) Neptune</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q3-d" name="question3" value="D">
+                        <label for="q3-d">D) Jupiter</label>
+                    </div>
+                </div>
+            </div>
+            <div class="question">
+                <div class="questionText">
+                    <p>4. What is the name of the giant spiral galaxy closest to our Milky Way Galaxy?</p>
+                </div>
+                <div id="options">
+                    <div class="option">
+                        <input type="radio" id="q4-a" name="question4" value="A">
+                        <label for="q4-a">A) Andromeda</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q4-b" name="question4" value="B">
+                        <label for="q4-b">B) Sombrero</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q4-c" name="question4" value="C">
+                        <label for="q4-c">C) Triangulum</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q4-d" name="question4" value="D">
+                        <label for="q4-d">D) Magellanic Clouds</label>
+                    </div>
+                </div>
+            </div>
+            <div class="question">
+                <div class="questionText">
+                    <p>5. Which is the hottest planet in the solar system? (Hint: Due to greenhouse gases in its atmosphere, it is even hotter than Mercury.)</p>
+                </div>
+                <div id="options">
+                    <div class="option">
+                        <input type="radio" id="q5-a" name="question5" value="A">
+                        <label for="q5-a">A) Mercury</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q5-b" name="question5" value="B">
+                        <label for="q5-b">B) Mars</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q5-c" name="question5" value="C">
+                        <label for="q5-c">C) Jupiter</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q5-d" name="question5" value="D">
+                        <label for="q5-d">D) Venus</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="buttonDiv">
+            <button id="button" type="submit">See Results</button>
+            <p id="resultText"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
